@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Purrzle</string>
+    <string name="title_activity_main">Purrzle</string>
+    <string name="package_name">com.purrzle.game</string>
+    <string name="custom_url_scheme">com.purrzle.game</string>
+    <!-- Google TEST App ID. Replace with your own AdMob Android App ID before release. -->
+    <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+</resources>

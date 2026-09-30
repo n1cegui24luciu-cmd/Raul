@@ -1,0 +1,15 @@
+{
+  "appId": "com.purrzle.game",
+  "appName": "Purrzle",
+  "webDir": "dist",
+  "backgroundColor": "#FFE9D6",
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "backgroundColor": "#FFE9D6",
+      "showSpinner": false
+    }
+  },
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "never" }
+}
